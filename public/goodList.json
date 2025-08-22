@@ -1,0 +1,1802 @@
+[
+  {
+    "date": "2025-07-12",
+    "name": "桃子",
+    "address": "四川成都",
+    "status": 0
+  },
+  {
+    "date": "2025-04-30",
+    "name": "橙子",
+    "address": "云南昆明",
+    "status": -1
+  },
+  {
+    "date": "2025-03-11",
+    "name": "橙子",
+    "address": "河北保定",
+    "status": -1
+  },
+  {
+    "date": "2025-07-15",
+    "name": "菠萝",
+    "address": "海南三亚",
+    "status": -2
+  },
+  {
+    "date": "2025-03-03",
+    "name": "桃子",
+    "address": "山东烟台",
+    "status": 1
+  },
+  {
+    "date": "2025-08-07",
+    "name": "葡萄",
+    "address": "广东广州",
+    "status": -2
+  },
+  {
+    "date": "2025-02-14",
+    "name": "菠萝",
+    "address": "广东广州",
+    "status": 0
+  },
+  {
+    "date": "2025-09-25",
+    "name": "橙子",
+    "address": "云南昆明",
+    "status": -1
+  },
+  {
+    "date": "2025-03-01",
+    "name": "菠萝",
+    "address": "新疆吐鲁番",
+    "status": 1
+  },
+  {
+    "date": "2025-07-07",
+    "name": "苹果",
+    "address": "辽宁大连",
+    "status": 1
+  },
+  {
+    "date": "2025-06-13",
+    "name": "菠萝",
+    "address": "云南昆明",
+    "status": -2
+  },
+  {
+    "date": "2025-09-03",
+    "name": "桃子",
+    "address": "河北保定",
+    "status": 0
+  },
+  {
+    "date": "2025-12-06",
+    "name": "西瓜",
+    "address": "云南昆明",
+    "status": -2
+  },
+  {
+    "date": "2025-07-28",
+    "name": "葡萄",
+    "address": "四川成都",
+    "status": 1
+  },
+  {
+    "date": "2025-12-20",
+    "name": "葡萄",
+    "address": "新疆吐鲁番",
+    "status": -1
+  },
+  {
+    "date": "2025-02-26",
+    "name": "桃子",
+    "address": "海南三亚",
+    "status": -2
+  },
+  {
+    "date": "2025-04-04",
+    "name": "橙子",
+    "address": "四川成都",
+    "status": 0
+  },
+  {
+    "date": "2025-06-26",
+    "name": "草莓",
+    "address": "四川成都",
+    "status": 0
+  },
+  {
+    "date": "2025-06-15",
+    "name": "苹果",
+    "address": "广东广州",
+    "status": 0
+  },
+  {
+    "date": "2025-01-14",
+    "name": "葡萄",
+    "address": "福建漳州",
+    "status": 0
+  },
+  {
+    "date": "2025-12-23",
+    "name": "草莓",
+    "address": "云南昆明",
+    "status": -2
+  },
+  {
+    "date": "2025-04-13",
+    "name": "橙子",
+    "address": "辽宁大连",
+    "status": 1
+  },
+  {
+    "date": "2025-10-02",
+    "name": "草莓",
+    "address": "河北保定",
+    "status": 1
+  },
+  {
+    "date": "2025-12-31",
+    "name": "苹果",
+    "address": "四川成都",
+    "status": -1
+  },
+  {
+    "date": "2025-01-08",
+    "name": "葡萄",
+    "address": "辽宁大连",
+    "status": -2
+  },
+  {
+    "date": "2025-03-01",
+    "name": "梨",
+    "address": "广东广州",
+    "status": 0
+  },
+  {
+    "date": "2025-09-20",
+    "name": "西瓜",
+    "address": "广西南宁",
+    "status": -2
+  },
+  {
+    "date": "2025-08-19",
+    "name": "香蕉",
+    "address": "河北保定",
+    "status": -2
+  },
+  {
+    "date": "2025-05-19",
+    "name": "苹果",
+    "address": "河北保定",
+    "status": 0
+  },
+  {
+    "date": "2025-02-13",
+    "name": "苹果",
+    "address": "山东烟台",
+    "status": -1
+  },
+  {
+    "date": "2025-04-26",
+    "name": "苹果",
+    "address": "河北保定",
+    "status": -2
+  },
+  {
+    "date": "2025-09-15",
+    "name": "香蕉",
+    "address": "辽宁大连",
+    "status": 1
+  },
+  {
+    "date": "2025-08-15",
+    "name": "樱桃",
+    "address": "河北保定",
+    "status": 1
+  },
+  {
+    "date": "2025-10-22",
+    "name": "苹果",
+    "address": "四川成都",
+    "status": 0
+  },
+  {
+    "date": "2025-09-21",
+    "name": "苹果",
+    "address": "新疆吐鲁番",
+    "status": 0
+  },
+  {
+    "date": "2025-01-03",
+    "name": "葡萄",
+    "address": "福建漳州",
+    "status": -1
+  },
+  {
+    "date": "2025-05-24",
+    "name": "草莓",
+    "address": "广西南宁",
+    "status": -1
+  },
+  {
+    "date": "2025-09-12",
+    "name": "菠萝",
+    "address": "云南昆明",
+    "status": -1
+  },
+  {
+    "date": "2025-05-19",
+    "name": "香蕉",
+    "address": "云南昆明",
+    "status": -1
+  },
+  {
+    "date": "2025-11-17",
+    "name": "西瓜",
+    "address": "云南昆明",
+    "status": 1
+  },
+  {
+    "date": "2025-02-26",
+    "name": "苹果",
+    "address": "广西南宁",
+    "status": 1
+  },
+  {
+    "date": "2025-06-18",
+    "name": "樱桃",
+    "address": "河北保定",
+    "status": -1
+  },
+  {
+    "date": "2025-11-06",
+    "name": "樱桃",
+    "address": "辽宁大连",
+    "status": 0
+  },
+  {
+    "date": "2025-06-20",
+    "name": "西瓜",
+    "address": "云南昆明",
+    "status": 1
+  },
+  {
+    "date": "2025-07-25",
+    "name": "菠萝",
+    "address": "辽宁大连",
+    "status": -2
+  },
+  {
+    "date": "2025-06-05",
+    "name": "苹果",
+    "address": "海南三亚",
+    "status": 0
+  },
+  {
+    "date": "2025-02-11",
+    "name": "西瓜",
+    "address": "新疆吐鲁番",
+    "status": 1
+  },
+  {
+    "date": "2025-06-19",
+    "name": "菠萝",
+    "address": "河北保定",
+    "status": -1
+  },
+  {
+    "date": "2025-02-20",
+    "name": "橙子",
+    "address": "福建漳州",
+    "status": 0
+  },
+  {
+    "date": "2025-06-30",
+    "name": "梨",
+    "address": "河北保定",
+    "status": 0
+  },
+  {
+    "date": "2025-08-26",
+    "name": "梨",
+    "address": "四川成都",
+    "status": -2
+  },
+  {
+    "date": "2025-09-13",
+    "name": "草莓",
+    "address": "山东烟台",
+    "status": -1
+  },
+  {
+    "date": "2025-07-21",
+    "name": "葡萄",
+    "address": "河北保定",
+    "status": 1
+  },
+  {
+    "date": "2025-08-29",
+    "name": "香蕉",
+    "address": "海南三亚",
+    "status": -1
+  },
+  {
+    "date": "2025-04-20",
+    "name": "香蕉",
+    "address": "河北保定",
+    "status": -1
+  },
+  {
+    "date": "2025-06-25",
+    "name": "苹果",
+    "address": "海南三亚",
+    "status": 1
+  },
+  {
+    "date": "2025-03-22",
+    "name": "葡萄",
+    "address": "海南三亚",
+    "status": 0
+  },
+  {
+    "date": "2025-04-12",
+    "name": "苹果",
+    "address": "辽宁大连",
+    "status": -2
+  },
+  {
+    "date": "2025-11-07",
+    "name": "香蕉",
+    "address": "云南昆明",
+    "status": -1
+  },
+  {
+    "date": "2025-08-08",
+    "name": "葡萄",
+    "address": "云南昆明",
+    "status": 1
+  },
+  {
+    "date": "2025-04-27",
+    "name": "西瓜",
+    "address": "四川成都",
+    "status": 1
+  },
+  {
+    "date": "2025-11-27",
+    "name": "西瓜",
+    "address": "福建漳州",
+    "status": -1
+  },
+  {
+    "date": "2025-12-06",
+    "name": "菠萝",
+    "address": "新疆吐鲁番",
+    "status": 0
+  },
+  {
+    "date": "2025-06-09",
+    "name": "香蕉",
+    "address": "河北保定",
+    "status": 0
+  },
+  {
+    "date": "2025-04-19",
+    "name": "葡萄",
+    "address": "广东广州",
+    "status": -1
+  },
+  {
+    "date": "2025-11-17",
+    "name": "香蕉",
+    "address": "海南三亚",
+    "status": -1
+  },
+  {
+    "date": "2025-06-19",
+    "name": "菠萝",
+    "address": "新疆吐鲁番",
+    "status": 0
+  },
+  {
+    "date": "2025-10-12",
+    "name": "草莓",
+    "address": "四川成都",
+    "status": -2
+  },
+  {
+    "date": "2025-04-01",
+    "name": "桃子",
+    "address": "辽宁大连",
+    "status": -1
+  },
+  {
+    "date": "2025-11-27",
+    "name": "菠萝",
+    "address": "广西南宁",
+    "status": 1
+  },
+  {
+    "date": "2025-12-11",
+    "name": "橙子",
+    "address": "新疆吐鲁番",
+    "status": -2
+  },
+  {
+    "date": "2025-03-21",
+    "name": "菠萝",
+    "address": "海南三亚",
+    "status": 0
+  },
+  {
+    "date": "2025-01-14",
+    "name": "西瓜",
+    "address": "广西南宁",
+    "status": -1
+  },
+  {
+    "date": "2025-06-05",
+    "name": "香蕉",
+    "address": "新疆吐鲁番",
+    "status": -1
+  },
+  {
+    "date": "2025-09-05",
+    "name": "香蕉",
+    "address": "新疆吐鲁番",
+    "status": -2
+  },
+  {
+    "date": "2025-03-25",
+    "name": "葡萄",
+    "address": "山东烟台",
+    "status": 0
+  },
+  {
+    "date": "2025-08-07",
+    "name": "葡萄",
+    "address": "福建漳州",
+    "status": 1
+  },
+  {
+    "date": "2025-09-12",
+    "name": "草莓",
+    "address": "山东烟台",
+    "status": 1
+  },
+  {
+    "date": "2025-05-22",
+    "name": "樱桃",
+    "address": "四川成都",
+    "status": -2
+  },
+  {
+    "date": "2025-01-30",
+    "name": "葡萄",
+    "address": "四川成都",
+    "status": 0
+  },
+  {
+    "date": "2025-04-05",
+    "name": "西瓜",
+    "address": "辽宁大连",
+    "status": 1
+  },
+  {
+    "date": "2025-12-20",
+    "name": "桃子",
+    "address": "云南昆明",
+    "status": 0
+  },
+  {
+    "date": "2025-06-19",
+    "name": "桃子",
+    "address": "河北保定",
+    "status": -2
+  },
+  {
+    "date": "2025-12-10",
+    "name": "樱桃",
+    "address": "河北保定",
+    "status": -1
+  },
+  {
+    "date": "2025-05-02",
+    "name": "樱桃",
+    "address": "山东烟台",
+    "status": 0
+  },
+  {
+    "date": "2025-09-24",
+    "name": "西瓜",
+    "address": "海南三亚",
+    "status": 1
+  },
+  {
+    "date": "2025-02-16",
+    "name": "橙子",
+    "address": "广东广州",
+    "status": 0
+  },
+  {
+    "date": "2025-12-29",
+    "name": "草莓",
+    "address": "河北保定",
+    "status": 1
+  },
+  {
+    "date": "2025-01-12",
+    "name": "葡萄",
+    "address": "广东广州",
+    "status": 1
+  },
+  {
+    "date": "2025-11-02",
+    "name": "苹果",
+    "address": "河北保定",
+    "status": -1
+  },
+  {
+    "date": "2025-10-04",
+    "name": "梨",
+    "address": "海南三亚",
+    "status": -1
+  },
+  {
+    "date": "2025-05-26",
+    "name": "苹果",
+    "address": "广西南宁",
+    "status": 0
+  },
+  {
+    "date": "2025-04-01",
+    "name": "草莓",
+    "address": "福建漳州",
+    "status": -1
+  },
+  {
+    "date": "2025-05-18",
+    "name": "梨",
+    "address": "辽宁大连",
+    "status": -1
+  },
+  {
+    "date": "2025-02-13",
+    "name": "草莓",
+    "address": "海南三亚",
+    "status": -2
+  },
+  {
+    "date": "2025-04-02",
+    "name": "西瓜",
+    "address": "新疆吐鲁番",
+    "status": 1
+  },
+  {
+    "date": "2025-07-14",
+    "name": "菠萝",
+    "address": "广东广州",
+    "status": 0
+  },
+  {
+    "date": "2025-01-11",
+    "name": "樱桃",
+    "address": "山东烟台",
+    "status": -2
+  },
+  {
+    "date": "2025-04-28",
+    "name": "草莓",
+    "address": "广东广州",
+    "status": 1
+  },
+  {
+    "date": "2025-12-16",
+    "name": "葡萄",
+    "address": "海南三亚",
+    "status": -2
+  },
+  {
+    "date": "2025-11-10",
+    "name": "草莓",
+    "address": "河北保定",
+    "status": -2
+  },
+  {
+    "date": "2025-12-19",
+    "name": "菠萝",
+    "address": "云南昆明",
+    "status": -2
+  },
+  {
+    "date": "2025-05-26",
+    "name": "香蕉",
+    "address": "辽宁大连",
+    "status": 0
+  },
+  {
+    "date": "2025-05-17",
+    "name": "苹果",
+    "address": "新疆吐鲁番",
+    "status": 1
+  },
+  {
+    "date": "2025-07-09",
+    "name": "菠萝",
+    "address": "河北保定",
+    "status": 0
+  },
+  {
+    "date": "2025-06-22",
+    "name": "橙子",
+    "address": "四川成都",
+    "status": -1
+  },
+  {
+    "date": "2025-10-27",
+    "name": "梨",
+    "address": "辽宁大连",
+    "status": -2
+  },
+  {
+    "date": "2025-02-17",
+    "name": "菠萝",
+    "address": "河北保定",
+    "status": -1
+  },
+  {
+    "date": "2025-11-10",
+    "name": "香蕉",
+    "address": "山东烟台",
+    "status": -1
+  },
+  {
+    "date": "2025-09-04",
+    "name": "桃子",
+    "address": "广西南宁",
+    "status": -1
+  },
+  {
+    "date": "2025-12-18",
+    "name": "草莓",
+    "address": "新疆吐鲁番",
+    "status": -2
+  },
+  {
+    "date": "2025-11-29",
+    "name": "苹果",
+    "address": "河北保定",
+    "status": 0
+  },
+  {
+    "date": "2025-10-03",
+    "name": "桃子",
+    "address": "广东广州",
+    "status": 0
+  },
+  {
+    "date": "2025-08-26",
+    "name": "橙子",
+    "address": "福建漳州",
+    "status": 0
+  },
+  {
+    "date": "2025-04-12",
+    "name": "香蕉",
+    "address": "广西南宁",
+    "status": 1
+  },
+  {
+    "date": "2025-02-23",
+    "name": "葡萄",
+    "address": "河北保定",
+    "status": -2
+  },
+  {
+    "date": "2025-12-15",
+    "name": "桃子",
+    "address": "广东广州",
+    "status": 1
+  },
+  {
+    "date": "2025-06-22",
+    "name": "西瓜",
+    "address": "山东烟台",
+    "status": -2
+  },
+  {
+    "date": "2025-03-25",
+    "name": "桃子",
+    "address": "海南三亚",
+    "status": 0
+  },
+  {
+    "date": "2025-08-29",
+    "name": "橙子",
+    "address": "四川成都",
+    "status": 1
+  },
+  {
+    "date": "2025-11-28",
+    "name": "梨",
+    "address": "广西南宁",
+    "status": 0
+  },
+  {
+    "date": "2025-09-28",
+    "name": "苹果",
+    "address": "山东烟台",
+    "status": 0
+  },
+  {
+    "date": "2025-03-18",
+    "name": "樱桃",
+    "address": "辽宁大连",
+    "status": 0
+  },
+  {
+    "date": "2025-01-16",
+    "name": "樱桃",
+    "address": "山东烟台",
+    "status": -1
+  },
+  {
+    "date": "2025-03-31",
+    "name": "樱桃",
+    "address": "海南三亚",
+    "status": 1
+  },
+  {
+    "date": "2025-11-09",
+    "name": "香蕉",
+    "address": "广东广州",
+    "status": -2
+  },
+  {
+    "date": "2025-10-23",
+    "name": "苹果",
+    "address": "海南三亚",
+    "status": -2
+  },
+  {
+    "date": "2025-05-14",
+    "name": "梨",
+    "address": "山东烟台",
+    "status": 0
+  },
+  {
+    "date": "2025-04-11",
+    "name": "葡萄",
+    "address": "云南昆明",
+    "status": 1
+  },
+  {
+    "date": "2025-06-13",
+    "name": "草莓",
+    "address": "河北保定",
+    "status": 0
+  },
+  {
+    "date": "2025-01-10",
+    "name": "葡萄",
+    "address": "海南三亚",
+    "status": -2
+  },
+  {
+    "date": "2025-05-23",
+    "name": "梨",
+    "address": "广东广州",
+    "status": 0
+  },
+  {
+    "date": "2025-08-29",
+    "name": "梨",
+    "address": "广东广州",
+    "status": -1
+  },
+  {
+    "date": "2025-09-24",
+    "name": "桃子",
+    "address": "海南三亚",
+    "status": -2
+  },
+  {
+    "date": "2025-07-17",
+    "name": "苹果",
+    "address": "河北保定",
+    "status": -2
+  },
+  {
+    "date": "2025-12-11",
+    "name": "葡萄",
+    "address": "山东烟台",
+    "status": -2
+  },
+  {
+    "date": "2025-04-13",
+    "name": "樱桃",
+    "address": "山东烟台",
+    "status": 1
+  },
+  {
+    "date": "2025-02-21",
+    "name": "梨",
+    "address": "福建漳州",
+    "status": -2
+  },
+  {
+    "date": "2025-04-18",
+    "name": "梨",
+    "address": "广东广州",
+    "status": -2
+  },
+  {
+    "date": "2025-06-18",
+    "name": "梨",
+    "address": "福建漳州",
+    "status": 1
+  },
+  {
+    "date": "2025-04-29",
+    "name": "橙子",
+    "address": "广东广州",
+    "status": -2
+  },
+  {
+    "date": "2025-02-07",
+    "name": "草莓",
+    "address": "新疆吐鲁番",
+    "status": 0
+  },
+  {
+    "date": "2025-02-22",
+    "name": "桃子",
+    "address": "山东烟台",
+    "status": -1
+  },
+  {
+    "date": "2025-07-06",
+    "name": "桃子",
+    "address": "云南昆明",
+    "status": -2
+  },
+  {
+    "date": "2025-10-28",
+    "name": "樱桃",
+    "address": "四川成都",
+    "status": -1
+  },
+  {
+    "date": "2025-06-13",
+    "name": "梨",
+    "address": "海南三亚",
+    "status": 1
+  },
+  {
+    "date": "2025-04-05",
+    "name": "苹果",
+    "address": "辽宁大连",
+    "status": -1
+  },
+  {
+    "date": "2025-08-22",
+    "name": "香蕉",
+    "address": "广东广州",
+    "status": 1
+  },
+  {
+    "date": "2025-11-23",
+    "name": "橙子",
+    "address": "云南昆明",
+    "status": 1
+  },
+  {
+    "date": "2025-04-21",
+    "name": "草莓",
+    "address": "辽宁大连",
+    "status": -1
+  },
+  {
+    "date": "2025-12-16",
+    "name": "香蕉",
+    "address": "辽宁大连",
+    "status": -1
+  },
+  {
+    "date": "2025-10-21",
+    "name": "西瓜",
+    "address": "四川成都",
+    "status": -1
+  },
+  {
+    "date": "2025-05-11",
+    "name": "梨",
+    "address": "河北保定",
+    "status": -1
+  },
+  {
+    "date": "2025-08-02",
+    "name": "桃子",
+    "address": "云南昆明",
+    "status": 0
+  },
+  {
+    "date": "2025-01-04",
+    "name": "桃子",
+    "address": "四川成都",
+    "status": -1
+  },
+  {
+    "date": "2025-08-28",
+    "name": "香蕉",
+    "address": "辽宁大连",
+    "status": 1
+  },
+  {
+    "date": "2025-12-18",
+    "name": "香蕉",
+    "address": "广西南宁",
+    "status": 1
+  },
+  {
+    "date": "2025-09-30",
+    "name": "香蕉",
+    "address": "福建漳州",
+    "status": 0
+  },
+  {
+    "date": "2025-12-04",
+    "name": "橙子",
+    "address": "福建漳州",
+    "status": 1
+  },
+  {
+    "date": "2025-10-08",
+    "name": "桃子",
+    "address": "河北保定",
+    "status": 0
+  },
+  {
+    "date": "2025-01-30",
+    "name": "草莓",
+    "address": "辽宁大连",
+    "status": 1
+  },
+  {
+    "date": "2025-05-07",
+    "name": "西瓜",
+    "address": "新疆吐鲁番",
+    "status": -1
+  },
+  {
+    "date": "2025-01-10",
+    "name": "桃子",
+    "address": "广西南宁",
+    "status": 1
+  },
+  {
+    "date": "2025-03-23",
+    "name": "菠萝",
+    "address": "河北保定",
+    "status": 1
+  },
+  {
+    "date": "2025-03-14",
+    "name": "葡萄",
+    "address": "广东广州",
+    "status": 0
+  },
+  {
+    "date": "2025-04-28",
+    "name": "梨",
+    "address": "四川成都",
+    "status": 0
+  },
+  {
+    "date": "2025-04-26",
+    "name": "西瓜",
+    "address": "广东广州",
+    "status": 0
+  },
+  {
+    "date": "2025-03-17",
+    "name": "香蕉",
+    "address": "广东广州",
+    "status": -1
+  },
+  {
+    "date": "2025-05-09",
+    "name": "苹果",
+    "address": "广东广州",
+    "status": 1
+  },
+  {
+    "date": "2025-02-05",
+    "name": "西瓜",
+    "address": "广西南宁",
+    "status": 0
+  },
+  {
+    "date": "2025-07-09",
+    "name": "西瓜",
+    "address": "山东烟台",
+    "status": -2
+  },
+  {
+    "date": "2025-05-11",
+    "name": "草莓",
+    "address": "广西南宁",
+    "status": 0
+  },
+  {
+    "date": "2025-12-30",
+    "name": "菠萝",
+    "address": "山东烟台",
+    "status": 1
+  },
+  {
+    "date": "2025-01-23",
+    "name": "苹果",
+    "address": "新疆吐鲁番",
+    "status": -2
+  },
+  {
+    "date": "2025-08-15",
+    "name": "樱桃",
+    "address": "四川成都",
+    "status": -1
+  },
+  {
+    "date": "2025-09-08",
+    "name": "樱桃",
+    "address": "云南昆明",
+    "status": -2
+  },
+  {
+    "date": "2025-09-12",
+    "name": "樱桃",
+    "address": "广西南宁",
+    "status": 1
+  },
+  {
+    "date": "2025-03-16",
+    "name": "葡萄",
+    "address": "云南昆明",
+    "status": 1
+  },
+  {
+    "date": "2025-10-26",
+    "name": "草莓",
+    "address": "广西南宁",
+    "status": -2
+  },
+  {
+    "date": "2025-05-04",
+    "name": "葡萄",
+    "address": "新疆吐鲁番",
+    "status": -1
+  },
+  {
+    "date": "2025-09-24",
+    "name": "苹果",
+    "address": "云南昆明",
+    "status": -2
+  },
+  {
+    "date": "2025-09-10",
+    "name": "香蕉",
+    "address": "广西南宁",
+    "status": -1
+  },
+  {
+    "date": "2025-07-05",
+    "name": "樱桃",
+    "address": "广西南宁",
+    "status": 1
+  },
+  {
+    "date": "2025-02-05",
+    "name": "梨",
+    "address": "四川成都",
+    "status": 1
+  },
+  {
+    "date": "2025-03-16",
+    "name": "桃子",
+    "address": "辽宁大连",
+    "status": 1
+  },
+  {
+    "date": "2025-07-25",
+    "name": "樱桃",
+    "address": "广东广州",
+    "status": -2
+  },
+  {
+    "date": "2025-11-23",
+    "name": "香蕉",
+    "address": "山东烟台",
+    "status": 0
+  },
+  {
+    "date": "2025-09-16",
+    "name": "草莓",
+    "address": "河北保定",
+    "status": 0
+  },
+  {
+    "date": "2025-04-20",
+    "name": "苹果",
+    "address": "广东广州",
+    "status": -2
+  },
+  {
+    "date": "2025-09-16",
+    "name": "西瓜",
+    "address": "福建漳州",
+    "status": -2
+  },
+  {
+    "date": "2025-06-17",
+    "name": "苹果",
+    "address": "辽宁大连",
+    "status": -1
+  },
+  {
+    "date": "2025-02-17",
+    "name": "草莓",
+    "address": "山东烟台",
+    "status": 0
+  },
+  {
+    "date": "2025-03-27",
+    "name": "梨",
+    "address": "四川成都",
+    "status": -1
+  },
+  {
+    "date": "2025-04-22",
+    "name": "香蕉",
+    "address": "四川成都",
+    "status": 0
+  },
+  {
+    "date": "2025-03-05",
+    "name": "梨",
+    "address": "广东广州",
+    "status": 0
+  },
+  {
+    "date": "2025-06-12",
+    "name": "橙子",
+    "address": "四川成都",
+    "status": -2
+  },
+  {
+    "date": "2025-10-10",
+    "name": "橙子",
+    "address": "河北保定",
+    "status": 1
+  },
+  {
+    "date": "2025-11-29",
+    "name": "西瓜",
+    "address": "辽宁大连",
+    "status": 0
+  },
+  {
+    "date": "2025-09-01",
+    "name": "樱桃",
+    "address": "福建漳州",
+    "status": 0
+  },
+  {
+    "date": "2025-11-30",
+    "name": "葡萄",
+    "address": "山东烟台",
+    "status": -1
+  },
+  {
+    "date": "2025-12-29",
+    "name": "香蕉",
+    "address": "海南三亚",
+    "status": 1
+  },
+  {
+    "date": "2025-12-17",
+    "name": "桃子",
+    "address": "新疆吐鲁番",
+    "status": -2
+  },
+  {
+    "date": "2025-11-24",
+    "name": "西瓜",
+    "address": "辽宁大连",
+    "status": -1
+  },
+  {
+    "date": "2025-09-25",
+    "name": "橙子",
+    "address": "福建漳州",
+    "status": 0
+  },
+  {
+    "date": "2025-10-05",
+    "name": "樱桃",
+    "address": "广东广州",
+    "status": 1
+  },
+  {
+    "date": "2025-02-12",
+    "name": "樱桃",
+    "address": "广东广州",
+    "status": 0
+  },
+  {
+    "date": "2025-11-01",
+    "name": "樱桃",
+    "address": "福建漳州",
+    "status": 0
+  },
+  {
+    "date": "2025-08-19",
+    "name": "菠萝",
+    "address": "广西南宁",
+    "status": 0
+  },
+  {
+    "date": "2025-06-24",
+    "name": "梨",
+    "address": "河北保定",
+    "status": 1
+  },
+  {
+    "date": "2025-03-28",
+    "name": "葡萄",
+    "address": "新疆吐鲁番",
+    "status": -2
+  },
+  {
+    "date": "2025-01-05",
+    "name": "草莓",
+    "address": "新疆吐鲁番",
+    "status": -1
+  },
+  {
+    "date": "2025-04-28",
+    "name": "樱桃",
+    "address": "云南昆明",
+    "status": -2
+  },
+  {
+    "date": "2025-06-08",
+    "name": "香蕉",
+    "address": "广东广州",
+    "status": 0
+  },
+  {
+    "date": "2025-03-14",
+    "name": "苹果",
+    "address": "云南昆明",
+    "status": 1
+  },
+  {
+    "date": "2025-01-12",
+    "name": "梨",
+    "address": "辽宁大连",
+    "status": 1
+  },
+  {
+    "date": "2025-02-14",
+    "name": "香蕉",
+    "address": "新疆吐鲁番",
+    "status": 0
+  },
+  {
+    "date": "2025-03-01",
+    "name": "梨",
+    "address": "云南昆明",
+    "status": 0
+  },
+  {
+    "date": "2025-08-17",
+    "name": "菠萝",
+    "address": "河北保定",
+    "status": 0
+  },
+  {
+    "date": "2025-01-07",
+    "name": "梨",
+    "address": "广东广州",
+    "status": -2
+  },
+  {
+    "date": "2025-02-26",
+    "name": "草莓",
+    "address": "云南昆明",
+    "status": 0
+  },
+  {
+    "date": "2025-07-27",
+    "name": "西瓜",
+    "address": "辽宁大连",
+    "status": -2
+  },
+  {
+    "date": "2025-12-27",
+    "name": "樱桃",
+    "address": "广西南宁",
+    "status": 0
+  },
+  {
+    "date": "2025-03-17",
+    "name": "香蕉",
+    "address": "海南三亚",
+    "status": -1
+  },
+  {
+    "date": "2025-07-11",
+    "name": "樱桃",
+    "address": "广东广州",
+    "status": -2
+  },
+  {
+    "date": "2025-03-08",
+    "name": "樱桃",
+    "address": "广东广州",
+    "status": 1
+  },
+  {
+    "date": "2025-12-26",
+    "name": "香蕉",
+    "address": "辽宁大连",
+    "status": -1
+  },
+  {
+    "date": "2025-05-18",
+    "name": "草莓",
+    "address": "福建漳州",
+    "status": 0
+  },
+  {
+    "date": "2025-06-25",
+    "name": "香蕉",
+    "address": "广西南宁",
+    "status": -2
+  },
+  {
+    "date": "2025-01-11",
+    "name": "西瓜",
+    "address": "新疆吐鲁番",
+    "status": 0
+  },
+  {
+    "date": "2025-11-14",
+    "name": "草莓",
+    "address": "云南昆明",
+    "status": -2
+  },
+  {
+    "date": "2025-10-06",
+    "name": "樱桃",
+    "address": "辽宁大连",
+    "status": -1
+  },
+  {
+    "date": "2025-07-12",
+    "name": "菠萝",
+    "address": "新疆吐鲁番",
+    "status": -1
+  },
+  {
+    "date": "2025-09-04",
+    "name": "苹果",
+    "address": "福建漳州",
+    "status": 0
+  },
+  {
+    "date": "2025-01-05",
+    "name": "菠萝",
+    "address": "河北保定",
+    "status": 1
+  },
+  {
+    "date": "2025-02-14",
+    "name": "苹果",
+    "address": "山东烟台",
+    "status": 1
+  },
+  {
+    "date": "2025-10-12",
+    "name": "菠萝",
+    "address": "广西南宁",
+    "status": 1
+  },
+  {
+    "date": "2025-01-28",
+    "name": "梨",
+    "address": "云南昆明",
+    "status": 1
+  },
+  {
+    "date": "2025-08-22",
+    "name": "桃子",
+    "address": "四川成都",
+    "status": -2
+  },
+  {
+    "date": "2025-11-16",
+    "name": "樱桃",
+    "address": "河北保定",
+    "status": 0
+  },
+  {
+    "date": "2025-08-25",
+    "name": "橙子",
+    "address": "福建漳州",
+    "status": 1
+  },
+  {
+    "date": "2025-11-11",
+    "name": "桃子",
+    "address": "海南三亚",
+    "status": 1
+  },
+  {
+    "date": "2025-09-26",
+    "name": "苹果",
+    "address": "河北保定",
+    "status": -1
+  },
+  {
+    "date": "2025-12-01",
+    "name": "樱桃",
+    "address": "山东烟台",
+    "status": 1
+  },
+  {
+    "date": "2025-01-02",
+    "name": "桃子",
+    "address": "山东烟台",
+    "status": -1
+  },
+  {
+    "date": "2025-07-20",
+    "name": "菠萝",
+    "address": "广西南宁",
+    "status": -2
+  },
+  {
+    "date": "2025-06-21",
+    "name": "菠萝",
+    "address": "云南昆明",
+    "status": -1
+  },
+  {
+    "date": "2025-12-26",
+    "name": "西瓜",
+    "address": "辽宁大连",
+    "status": -2
+  },
+  {
+    "date": "2025-06-05",
+    "name": "橙子",
+    "address": "福建漳州",
+    "status": -1
+  },
+  {
+    "date": "2025-09-16",
+    "name": "橙子",
+    "address": "四川成都",
+    "status": -2
+  },
+  {
+    "date": "2025-03-12",
+    "name": "桃子",
+    "address": "海南三亚",
+    "status": -2
+  },
+  {
+    "date": "2025-06-22",
+    "name": "菠萝",
+    "address": "广西南宁",
+    "status": -2
+  },
+  {
+    "date": "2025-04-25",
+    "name": "苹果",
+    "address": "广西南宁",
+    "status": -2
+  },
+  {
+    "date": "2025-06-10",
+    "name": "桃子",
+    "address": "四川成都",
+    "status": -2
+  },
+  {
+    "date": "2025-11-23",
+    "name": "香蕉",
+    "address": "广西南宁",
+    "status": 0
+  },
+  {
+    "date": "2025-11-17",
+    "name": "葡萄",
+    "address": "河北保定",
+    "status": 1
+  },
+  {
+    "date": "2025-08-25",
+    "name": "樱桃",
+    "address": "广西南宁",
+    "status": -2
+  },
+  {
+    "date": "2025-08-20",
+    "name": "梨",
+    "address": "河北保定",
+    "status": 1
+  },
+  {
+    "date": "2025-06-27",
+    "name": "橙子",
+    "address": "辽宁大连",
+    "status": 1
+  },
+  {
+    "date": "2025-05-19",
+    "name": "葡萄",
+    "address": "山东烟台",
+    "status": -2
+  },
+  {
+    "date": "2025-10-30",
+    "name": "草莓",
+    "address": "新疆吐鲁番",
+    "status": -1
+  },
+  {
+    "date": "2025-10-08",
+    "name": "菠萝",
+    "address": "新疆吐鲁番",
+    "status": 0
+  },
+  {
+    "date": "2025-02-18",
+    "name": "葡萄",
+    "address": "河北保定",
+    "status": -2
+  },
+  {
+    "date": "2025-04-15",
+    "name": "菠萝",
+    "address": "河北保定",
+    "status": 1
+  },
+  {
+    "date": "2025-12-10",
+    "name": "葡萄",
+    "address": "云南昆明",
+    "status": -2
+  },
+  {
+    "date": "2025-01-28",
+    "name": "苹果",
+    "address": "辽宁大连",
+    "status": -1
+  },
+  {
+    "date": "2025-01-20",
+    "name": "樱桃",
+    "address": "四川成都",
+    "status": 0
+  },
+  {
+    "date": "2025-07-19",
+    "name": "香蕉",
+    "address": "辽宁大连",
+    "status": -1
+  },
+  {
+    "date": "2025-07-01",
+    "name": "梨",
+    "address": "云南昆明",
+    "status": -2
+  },
+  {
+    "date": "2025-02-13",
+    "name": "樱桃",
+    "address": "山东烟台",
+    "status": -1
+  },
+  {
+    "date": "2025-07-25",
+    "name": "梨",
+    "address": "广东广州",
+    "status": -1
+  },
+  {
+    "date": "2025-07-27",
+    "name": "苹果",
+    "address": "广西南宁",
+    "status": 1
+  },
+  {
+    "date": "2025-01-16",
+    "name": "橙子",
+    "address": "海南三亚",
+    "status": 1
+  },
+  {
+    "date": "2025-11-08",
+    "name": "菠萝",
+    "address": "广东广州",
+    "status": 0
+  },
+  {
+    "date": "2025-09-10",
+    "name": "梨",
+    "address": "四川成都",
+    "status": 0
+  },
+  {
+    "date": "2025-06-28",
+    "name": "菠萝",
+    "address": "福建漳州",
+    "status": -1
+  },
+  {
+    "date": "2025-05-07",
+    "name": "苹果",
+    "address": "山东烟台",
+    "status": 0
+  },
+  {
+    "date": "2025-03-13",
+    "name": "樱桃",
+    "address": "山东烟台",
+    "status": 1
+  },
+  {
+    "date": "2025-11-11",
+    "name": "苹果",
+    "address": "山东烟台",
+    "status": 0
+  },
+  {
+    "date": "2025-07-19",
+    "name": "苹果",
+    "address": "新疆吐鲁番",
+    "status": -1
+  },
+  {
+    "date": "2025-01-06",
+    "name": "桃子",
+    "address": "新疆吐鲁番",
+    "status": -1
+  },
+  {
+    "date": "2025-09-18",
+    "name": "香蕉",
+    "address": "广西南宁",
+    "status": -2
+  },
+  {
+    "date": "2025-07-03",
+    "name": "葡萄",
+    "address": "辽宁大连",
+    "status": 0
+  },
+  {
+    "date": "2025-09-07",
+    "name": "草莓",
+    "address": "新疆吐鲁番",
+    "status": -2
+  },
+  {
+    "date": "2025-04-30",
+    "name": "草莓",
+    "address": "四川成都",
+    "status": 1
+  },
+  {
+    "date": "2025-07-23",
+    "name": "梨",
+    "address": "广东广州",
+    "status": -1
+  },
+  {
+    "date": "2025-10-08",
+    "name": "橙子",
+    "address": "四川成都",
+    "status": 1
+  },
+  {
+    "date": "2025-03-26",
+    "name": "草莓",
+    "address": "河北保定",
+    "status": -2
+  },
+  {
+    "date": "2025-12-21",
+    "name": "苹果",
+    "address": "四川成都",
+    "status": -2
+  },
+  {
+    "date": "2025-02-21",
+    "name": "草莓",
+    "address": "山东烟台",
+    "status": -2
+  },
+  {
+    "date": "2025-11-19",
+    "name": "樱桃",
+    "address": "云南昆明",
+    "status": -2
+  },
+  {
+    "date": "2025-10-29",
+    "name": "菠萝",
+    "address": "辽宁大连",
+    "status": 0
+  },
+  {
+    "date": "2025-09-08",
+    "name": "梨",
+    "address": "四川成都",
+    "status": 1
+  },
+  {
+    "date": "2025-03-07",
+    "name": "梨",
+    "address": "云南昆明",
+    "status": 1
+  },
+  {
+    "date": "2025-04-21",
+    "name": "橙子",
+    "address": "山东烟台",
+    "status": 1
+  },
+  {
+    "date": "2025-08-19",
+    "name": "菠萝",
+    "address": "海南三亚",
+    "status": -1
+  },
+  {
+    "date": "2025-05-13",
+    "name": "橙子",
+    "address": "辽宁大连",
+    "status": 0
+  },
+  {
+    "date": "2025-08-16",
+    "name": "草莓",
+    "address": "山东烟台",
+    "status": -2
+  },
+  {
+    "date": "2025-04-15",
+    "name": "香蕉",
+    "address": "广东广州",
+    "status": -1
+  },
+  {
+    "date": "2025-08-14",
+    "name": "草莓",
+    "address": "广西南宁",
+    "status": 0
+  },
+  {
+    "date": "2025-12-17",
+    "name": "香蕉",
+    "address": "山东烟台",
+    "status": 0
+  }
+]
